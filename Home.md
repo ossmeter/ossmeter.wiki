@@ -7,4 +7,10 @@ OSSMETER is not building another OSS forge but instead provides a meta-platform 
 
 # Tutorials
 
+## Developer
+* [[Getting started|getting-started]]
 * [[How to develop a metric provider|how-to-develop-a-metric-provider]]
+* [[How to develop an information source manager|how-to-develop-an-information-source-manager]]
+* [[Deploying OSSMETER|deploying-ossmeter]]
+
+## User
