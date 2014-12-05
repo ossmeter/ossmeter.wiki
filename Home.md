@@ -15,3 +15,4 @@ OSSMETER is not building another OSS forge but instead provides a meta-platform 
 
 ## User
 * [[Run OSSMETER on your internal projects|running-ossmeter]]
+* [[Connect to our REST API to consume the data we've computed in your own applications|rest-api]] 
