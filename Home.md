@@ -14,3 +14,4 @@ OSSMETER is not building another OSS forge but instead provides a meta-platform 
 * [[Deploying OSSMETER|deploying-ossmeter]]
 
 ## User
+* [[Run OSSMETER on your internal projects|running-ossmeter]]
