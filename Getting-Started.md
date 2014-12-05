@@ -6,7 +6,7 @@ This is a quick start guide to get the OSSMETER platform running from source.
 mongod --dbpath /data/db --port 27017
 ````
 
-* Get the latest version of the code, and checkout the `dev` branch:
+* Get the latest version of the code, and checkout the `dev` branch (please don't commit to the `master` branch: see [[Developer Guidelines|developer-style-guidelines]]):
 
 ````Shell
 git clone https://<YOUR-USERNAME-HERE>@opensourceprojects.eu/git/p/ossmeter/code-0 ossmeter
