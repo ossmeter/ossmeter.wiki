@@ -41,4 +41,4 @@ Open the "Launching" tab in the product configuration editor. In the "Program Ar
   * `-slave` : Spawns a thread that registers with the master and analyses allocated projects
   * `-apiServer` : Starts up the client API on localhost:8182
 
-If you are developing code for the OSSMETER platform, be sure to check out the [[Developer Style Guidelines|developer-style-guidelines]].
+If you are developing code for the OSSMETER platform, be sure to check out the [[Developer Guidelines|developer-guidelines]].
