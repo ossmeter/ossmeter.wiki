@@ -1,7 +1,9 @@
 This is a quick start guide to get the OSSMETER platform running from source.
 
 ### Start MongoDB
-For example:
+You can download MongoDB from the [MongoDb website](http://www.mongodb.org/downloads).
+
+Instructions for starting mongo can be found in the MongoDB [manual](http://docs.mongodb.org/manual/). For example:
 
 ````Shell
 mongod --dbpath /data/db --port 27017
