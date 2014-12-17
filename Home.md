@@ -5,10 +5,11 @@ To achieve this, OSSMETER computes trustworthy quality indicators by performing 
 
 OSSMETER is not building another OSS forge but instead provides a meta-platform for analysing existing OSS projects that are developed in existing OSS forges and foundations such as SourceForge, Google Code, GitHub, Eclipse, Mozilla and Apache.
 
-# Tutorials
+# Tutorials / Guides
 
 ## Developer
 * [[Getting started|getting-started]]
+* [[Platform configuration|platform-configuration]]
 * [[How to develop a metric provider|how-to-develop-a-metric-provider]]
 * [[How to develop an information source manager|how-to-develop-an-information-source-manager]]
 * [[Deploying OSSMETER|deploying-ossmeter]]
