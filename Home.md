@@ -7,6 +7,8 @@ OSSMETER is not building another OSS forge but instead provides a meta-platform 
 
 # Tutorials / Guides
 
+[[Frequently Asked Questions|FAQ]]
+
 ## Developer
 * [[Getting started|getting-started]]
 * [[Platform configuration|platform-configuration]]
