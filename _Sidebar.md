@@ -3,5 +3,5 @@
 * [[Deploying the platform|deploying-ossmeter]]
 * [[Frequently Asked Questions|FAQ]]
 
-* [[How to develop a metric provider|how-to-develop-a-metric-provider]]
-* [[How to develop an information source manager|how-to-develop-an-information-source-manager]]
+* [[How to develop a metric|how-to-develop-a-metric-provider]]
+* [[How to develop a manager|how-to-develop-an-information-source-manager]]
