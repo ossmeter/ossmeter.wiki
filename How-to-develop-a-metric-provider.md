@@ -335,7 +335,7 @@ As with metric providers, visualisation specifications are registered using exte
 Good job.
 
 ## Running the metric providers
-To run the metric providers defined above..
+See [[Running from Source|Running-from-source]]
 
 ## Homework
 Adapt the historical commits metric provider so that it stores the commits for each repository separately (in the above, it sums them all up). Write the MetVis specification - each series should be the commits for separate repositories.
