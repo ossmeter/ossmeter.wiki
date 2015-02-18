@@ -6,7 +6,7 @@ When starting the platform, you can pass a configuration file to control the beh
 
 The configuration file is a typical Java properties file. The properties that can be configured are:
 
-#### `node.id=<your name>` 
+#### `identifier=<your name>` 
 The identifier of the node. If not specified, the platform will attempt to use the node's hostname, and if it cannot resolve the hostname, it will generated a random UUID. 
 
 If you plan to multiple instances of the platform on the same machine, you should definitely specify different node identifiers.
