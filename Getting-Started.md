@@ -44,3 +44,10 @@ Open the "Launching" tab in the product configuration editor. In the "Program Ar
   * `-apiServer` : Starts up the client API on localhost:8182
 
 If you are developing code for the OSSMETER platform, be sure to check out the [[Developer Guidelines|developer-guidelines]].
+
+### Other Things
+If you want to run the Rascal source code metrics, you also need to have the following programs installed:
+
+* Git
+* SVN
+* Maven
