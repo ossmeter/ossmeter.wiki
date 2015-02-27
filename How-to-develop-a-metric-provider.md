@@ -293,7 +293,7 @@ Now everything is ready for both metrics to be executed :)
 But first. Let's specify how we want this historical metric to be visualised.
 
 ### 4. Define a MetVis visualisation specification
-[MetVis]{} is a JSON-based specification language and visualisation engine for metrics. You specify how the Pongo data model should be transformed into something that can be plotted on a chart. The MetVis [web page]() has numerous examples of this.
+[MetVis](https://github.com/ossmeter/metvis) is a JSON-based specification language and visualisation engine for metrics. You specify how the Pongo data model should be transformed into something that can be plotted on a chart. The MetVis [web page](http://jamesrobertwilliams.co.uk/ossmeter/metvis/help.html) has numerous examples of this.
 
 Create a folder in your historical metric project called 'vis'. In the 'vis' folder create a file called 'historicalcommits.json'. Here is the MetVis specification for the historical commits metric provider:
 
