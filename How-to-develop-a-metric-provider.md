@@ -319,7 +319,7 @@ Create a folder in your historical metric project called 'vis'. In the 'vis' fol
 }
 ~~~~
 
-The `metricId` field tells the platform which metric provider the specification visualises. A metric provider can have multiple visualisations. In this case, we just define one, which plots the date on the X-axis and the number of commits on the Y-axis. Fields in the Pongo data model are references using the $-sign. To access the date field of a historical metric, use `$__date`. The final two fields (`x` and `y`) are references to column names in the datatable specification. The `type` states that the data should be plotted as a line chart. You can test your MetVis specifications on the [MetVis playpen]().
+The `metricId` field tells the platform which metric provider the specification visualises. A metric provider can have multiple visualisations. In this case, we just define one, which plots the date on the X-axis and the number of commits on the Y-axis. Fields in the Pongo data model are references using the $-sign. To access the date field of a historical metric, use `$__date`. The final two fields (`x` and `y`) are references to column names in the datatable specification. The `type` states that the data should be plotted as a line chart. You can test your MetVis specifications on the [MetVis playpen](http://jamesrobertwilliams.co.uk/ossmeter/metvis/).
 
 
 
