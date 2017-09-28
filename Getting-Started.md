@@ -1,5 +1,7 @@
 This is a quick start guide to get the OSSMETER platform running from source.
 
+Although these instructions may apply to other versions of Eclipse, they were tested under Eclipse Neon.3 with plug-in development support (Eclipse IDE for RCP Developers package).
+
 ### Start MongoDB
 You can download MongoDB from the [MongoDb website](http://www.mongodb.org/downloads).
 
@@ -31,17 +33,18 @@ git checkout dev
 ````
 
 ### Setup Eclipse
-Open Eclipse and import all projects from the top level directory of the OSSMETER code.
+Open Eclipse and import all projects from the top level directory of the OSSMETER code (`File -> Import -> Existing projects into workspace`), and wait for all the projects to compile without errors.
 
 ### Validate and Run
 Open `org.ossmeter.platform.osgi/ossmeterfromfeature.product`
-  * Click the "validate" icon in the top right of the product configuration editor (it looks like a piece of paper with a tick)
-  * If things don't validate, there's something wrong - get in touch :)
-
-Open the "Launching" tab in the product configuration editor. In the "Program Arguments" text box specify the arguments you wish to run the platform with:
-  * `-master` : Spawns a thread in charge of scheduling projects to slaves
-  * `-slave` : Spawns a thread that registers with the master and analyses allocated projects
-  * `-apiServer` : Starts up the client API on localhost:8182
+  * Click the `Validate...` icon in the top right of the product configuration editor (the icon is a piece of paper with a tick)
+  * If things do not validate, there's something wrong -- get in touch :) Problems related to `org.eclipse.e4.core.di` aren't critical.
+  * Then, click the `Export an Eclipse product` on the left of the `Validate...` button. Uncheck the `Generate p2 repository` checkbox, select a destination directory and validate. After a while, the OSSMETER platform will be generated in the selected directory.
+  * The platform can then be run using the generated `eclipse` binary; it accepts the following arguments:
+    * `-master`: Spawns a thread in charge of scheduling projects to slaves
+    * `-slave`: Spawns a thread that registers with the master and analyses allocated projects
+    * `-apiServer`: Starts up the client API on localhost:8182
+  * To get a full platform running, first launch a master thread, then a slave, and finally the API server.
 
 If you are developing code for the OSSMETER platform, be sure to check out the [[Developer Guidelines|developer-guidelines]].
 
