@@ -35,7 +35,7 @@ git checkout dev
 ### Setup Eclipse
 Open Eclipse and import all projects from the top level directory of the OSSMETER code (`File -> Import -> Existing projects into workspace`), and wait for all the projects to compile without errors.
 
-### Validate and Run
+### Validate and Run the Platform
 Open `org.ossmeter.platform.osgi/ossmeterfromfeature.product`
   * Click the `Validate...` icon in the top right of the product configuration editor (the icon is a piece of paper with a tick)
   * If things do not validate, there's something wrong -- get in touch :) Problems related to `org.eclipse.e4.core.di` aren't critical.
@@ -47,6 +47,14 @@ Open `org.ossmeter.platform.osgi/ossmeterfromfeature.product`
   * To get a full platform running, first launch a master thread, then a slave, and finally the API server.
 
 If you are developing code for the OSSMETER platform, be sure to check out the [[Developer Guidelines|developer-guidelines]].
+
+### Run the dashboard
+The following instructions show how to compile and run the dashboard web app:
+
+  * Enter the `web/org-ossmeter-webapp/` directory within the OSSMETER repository.
+  * Compile and package the web app using [sbt](http://www.scala-sbt.org/): `sbt package`.
+  * Run the web app on port 9000 using sbt: `sbt start`
+  * Navigate to `http://localhost:9000/`
 
 ### Other Things
 If you want to run the Rascal source code metrics, you also need to have the following programs installed:
